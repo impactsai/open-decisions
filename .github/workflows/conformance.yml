@@ -18,3 +18,12 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run check
+      - name: Compare the optional Lean reference with the bundle validator
+        if: matrix.node == 22
+        env:
+          ELAN_TOOLCHAIN: leanprover/lean4:v4.15.0
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          elan toolchain install "$ELAN_TOOLCHAIN"
+          node docs/research/lean/compare.mjs
