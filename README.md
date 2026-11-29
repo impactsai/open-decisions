@@ -47,6 +47,7 @@ settlement each require their own records. None of these steps proves the next.
 | Walk through a decision | [Examples guide](examples/README.md) |
 | Integrate Jev, IXO, or a connector | [Integration boundaries](docs/integrations.md) |
 | Propose a change | [Contributing](CONTRIBUTING.md) and [governance](GOVERNANCE.md) |
+| Review the evidence for a classifier-backed rubric | [Draft RFC 0007 and its offline proof experiment](rfcs/0007-rubric-assurance.md) |
 
 ## Try it
 

@@ -33,6 +33,9 @@ execution in appropriate deterministic services. A Cloudflare gateway is an
 optional transport/operations choice; it changes none of these trust boundaries.
 The existing fixtures contain supplied values, not actual Jev responses.
 
+[Draft RFC 0007](../rfcs/0007-rubric-assurance.md) proposes how a kit can report
+its policy proofs, implementation comparisons and independent human validation.
+
 ## IXO Decisions and evaluation oracles
 
 An IXO adapter could map a rubric and mandate into `protocol`, a claim and evidence
